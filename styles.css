@@ -1,0 +1,78 @@
+div::after{
+    content:"my love";
+    background-color:pink;
+    color:#000000;
+    margin: 8px;
+}
+.title{
+    font-size: 54px;
+}
+.paragraph{
+    font-size: 20px;
+}
+.paragraph{
+    color:palevioletred;
+}
+
+div {
+    background-color: rgb(0, 255, 255);
+    color: #ffc0cb;
+    
+    width: 100%;
+    max-width: 500px;
+    height: 100%;
+    max-height: 500px;
+
+    margin: 10px;
+    padding: 10px;
+
+
+    
+    font-size: large;
+    font-weight: 100;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.box {
+    background-color: #ffc0cb;
+    color: #000000;
+    width: 100%;
+    max-width: 500px;
+    height: 100%;
+    max-height: 500px;
+
+    border:20px solid #000000;
+    margin:50px;
+    padding: 70px;
+}
+button{
+    transition:300ms;
+}
+
+button:hover{
+    opacity:30%;
+    background-color: teal;
+    padding: 4px;
+}
+
+
+.box2 {
+    background-color: teal;
+    color: #000000;
+    width: 100%;
+    max-width: 500px;
+    height: 100%;
+    max-height: 500px;
+    border:20px solid #000000;
+    margin:50px;
+    padding: 70px;  
+    font-size:larger
+}
+
+@media (max-width: 480px){
+    .title[
+        font-size: 32px;
+    ]
+    .paragraph[
+        font-size: 16px;
+        ]
+}
